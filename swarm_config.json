@@ -1,0 +1,19 @@
+{
+  "mt4_files_dir": "",
+  "symbols": [
+    "USOil"
+  ],
+  "timeframes": [
+    "M1",
+    "M5",
+    "M15",
+    "M30",
+    "H1"
+  ],
+  "timezone_offset_hours": 0,
+  "min_net_score": 0.2,
+  "learning_rate": 0.05,
+  "poll_seconds": 1.0,
+  "state_save_seconds": 30,
+  "trade_mode": "paper"
+}

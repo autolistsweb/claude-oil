@@ -1,0 +1,3 @@
+# The swarm brain is deliberately dependency-light so the installer works even
+# on a flaky connection. Everything else uses the Python standard library.
+numpy>=1.26

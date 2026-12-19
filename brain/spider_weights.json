@@ -1,0 +1,1723 @@
+{
+  "features": [
+    "conf",
+    "age",
+    "body",
+    "vol",
+    "htf",
+    "spread",
+    "bias",
+    "session",
+    "tzlean"
+  ],
+  "spiders": {
+    "P40": {
+      "pattern": "Hammer",
+      "family": "Candlestick",
+      "direction": 1,
+      "weights": [
+        0.195096,
+        -0.053025,
+        0.153226,
+        -0.343288,
+        0.583003,
+        -0.518117,
+        -0.05651,
+        -0.0737,
+        0.3
+      ],
+      "bias": -0.504904,
+      "signals": 1315,
+      "trades": 1,
+      "wins": 0,
+      "pnl_atr": -1.875,
+      "playbook": [
+        0.15,
+        1.0,
+        2.0
+      ]
+    },
+    "P41": {
+      "pattern": "Inverted Hammer",
+      "family": "Candlestick",
+      "direction": 1,
+      "weights": [
+        0.261274,
+        -0.085466,
+        0.171735,
+        -0.396183,
+        0.024114,
+        -0.604075,
+        0.389244,
+        0.02237,
+        0.296907
+      ],
+      "bias": -0.647286,
+      "signals": 811,
+      "trades": 3,
+      "wins": 1,
+      "pnl_atr": -1.8125,
+      "playbook": [
+        0.15,
+        1.0,
+        2.0
+      ]
+    },
+    "P42": {
+      "pattern": "Bullish Engulfing",
+      "family": "Candlestick",
+      "direction": 1,
+      "weights": [
+        0.125647,
+        0.004628,
+        0.122602,
+        -0.145259,
+        0.797728,
+        -0.522473,
+        -0.275016,
+        -0.093199,
+        0.385656
+      ],
+      "bias": -0.526969,
+      "signals": 651,
+      "trades": 3,
+      "wins": 1,
+      "pnl_atr": -2.0,
+      "playbook": [
+        0.1,
+        1.2,
+        2.2
+      ]
+    },
+    "P43": {
+      "pattern": "Morning Star",
+      "family": "Candlestick",
+      "direction": 1,
+      "weights": [
+        0.193098,
+        -0.142796,
+        0.119767,
+        -0.442045,
+        0.231692,
+        -0.697773,
+        -0.271175,
+        -0.229474,
+        0.359844
+      ],
+      "bias": -0.725869,
+      "signals": 829,
+      "trades": 2,
+      "wins": 0,
+      "pnl_atr": -3.9687,
+      "playbook": [
+        0.2,
+        1.4,
+        2.8
+      ]
+    },
+    "P44": {
+      "pattern": "Three White Soldiers",
+      "family": "Candlestick",
+      "direction": 1,
+      "weights": [
+        0.236807,
+        0.15,
+        0.007255,
+        -0.140941,
+        -0.050199,
+        -0.515355,
+        -0.516492,
+        -0.003478,
+        0.436868
+      ],
+      "bias": -0.616492,
+      "signals": 14,
+      "trades": 2,
+      "wins": 0,
+      "pnl_atr": -3.75,
+      "playbook": [
+        0.25,
+        1.5,
+        2.5
+      ]
+    },
+    "P45": {
+      "pattern": "Piercing Line",
+      "family": "Candlestick",
+      "direction": 1,
+      "weights": [
+        0.412473,
+        0.15,
+        0.104538,
+        -0.102982,
+        0.411571,
+        -0.481779,
+        -0.101789,
+        0.06669,
+        0.307257
+      ],
+      "bias": -0.523119,
+      "signals": 7,
+      "trades": 4,
+      "wins": 2,
+      "pnl_atr": -0.75,
+      "playbook": [
+        0.15,
+        1.1,
+        2.0
+      ]
+    },
+    "P46": {
+      "pattern": "Bullish Harami",
+      "family": "Candlestick",
+      "direction": 1,
+      "weights": [
+        0.598058,
+        0.15,
+        0.107786,
+        -0.031937,
+        -0.119903,
+        -0.231881,
+        0.094036,
+        0.202753,
+        0.315049
+      ],
+      "bias": -0.269903,
+      "signals": 7,
+      "trades": 1,
+      "wins": 0,
+      "pnl_atr": -1.25,
+      "playbook": [
+        0.3,
+        1.0,
+        1.8
+      ]
+    },
+    "P47": {
+      "pattern": "Tweezer Bottom",
+      "family": "Candlestick",
+      "direction": 1,
+      "weights": [
+        0.453865,
+        0.02353,
+        0.154135,
+        -0.327325,
+        0.183482,
+        -0.491883,
+        -0.012528,
+        -0.067013,
+        0.256848
+      ],
+      "bias": -0.510225,
+      "signals": 1692,
+      "trades": 1,
+      "wins": 0,
+      "pnl_atr": -1.9375,
+      "playbook": [
+        0.2,
+        1.0,
+        2.0
+      ]
+    },
+    "P48": {
+      "pattern": "Bullish Kicker",
+      "family": "Candlestick",
+      "direction": 1,
+      "weights": [
+        0.387109,
+        0.002529,
+        0.174273,
+        -0.196791,
+        0.592595,
+        -0.450478,
+        -0.148249,
+        0.119913,
+        0.302039
+      ],
+      "bias": -0.511273,
+      "signals": 32,
+      "trades": 4,
+      "wins": 2,
+      "pnl_atr": -1.25,
+      "playbook": [
+        0.1,
+        1.3,
+        2.4
+      ]
+    },
+    "P49": {
+      "pattern": "Bullish Marubozu",
+      "family": "Candlestick",
+      "direction": 1,
+      "weights": [
+        0.182501,
+        0.15,
+        -0.359635,
+        -0.320561,
+        0.370101,
+        -0.475116,
+        -0.324587,
+        0.111168,
+        0.482573
+      ],
+      "bias": -0.571167,
+      "signals": 87,
+      "trades": 3,
+      "wins": 1,
+      "pnl_atr": -2.75,
+      "playbook": [
+        0.3,
+        1.5,
+        2.0
+      ]
+    },
+    "P50": {
+      "pattern": "Shooting Star",
+      "family": "Candlestick",
+      "direction": -1,
+      "weights": [
+        0.164107,
+        0.200228,
+        0.184449,
+        0.008143,
+        0.3,
+        -0.517294,
+        0.318371,
+        0.090038,
+        0.105817
+      ],
+      "bias": -0.535893,
+      "signals": 811,
+      "trades": 3,
+      "wins": 1,
+      "pnl_atr": -1.5,
+      "playbook": [
+        0.15,
+        1.0,
+        2.0
+      ]
+    },
+    "P51": {
+      "pattern": "Hanging Man",
+      "family": "Candlestick",
+      "direction": -1,
+      "weights": [
+        0.144463,
+        0.167711,
+        0.179056,
+        -0.189397,
+        0.443143,
+        -0.54916,
+        0.652521,
+        -0.013739,
+        0.193141
+      ],
+      "bias": -0.641354,
+      "signals": 591,
+      "trades": 11,
+      "wins": 9,
+      "pnl_atr": 3.7188,
+      "playbook": [
+        0.15,
+        1.0,
+        2.0
+      ]
+    },
+    "P52": {
+      "pattern": "Bearish Engulfing",
+      "family": "Candlestick",
+      "direction": -1,
+      "weights": [
+        0.549824,
+        -0.04947,
+        0.123694,
+        -0.31298,
+        0.12243,
+        -0.342414,
+        0.515554,
+        0.12907,
+        0.301506
+      ],
+      "bias": -0.373503,
+      "signals": 669,
+      "trades": 5,
+      "wins": 4,
+      "pnl_atr": 0.25,
+      "playbook": [
+        0.1,
+        1.2,
+        2.2
+      ]
+    },
+    "P53": {
+      "pattern": "Evening Star",
+      "family": "Candlestick",
+      "direction": -1,
+      "weights": [
+        0.300537,
+        -0.054061,
+        0.09603,
+        -0.143994,
+        0.36367,
+        -0.538494,
+        0.328651,
+        0.01338,
+        0.145159
+      ],
+      "bias": -0.582617,
+      "signals": 814,
+      "trades": 3,
+      "wins": 3,
+      "pnl_atr": -2.4062,
+      "playbook": [
+        0.2,
+        1.4,
+        2.8
+      ]
+    },
+    "P54": {
+      "pattern": "Three Black Crows",
+      "family": "Candlestick",
+      "direction": -1,
+      "weights": [
+        0.72762,
+        0.15,
+        0.199529,
+        0.189636,
+        0.708638,
+        0.008266,
+        0.239034,
+        0.346426,
+        0.249893
+      ],
+      "bias": -0.002975,
+      "signals": 6,
+      "trades": 4,
+      "wins": 3,
+      "pnl_atr": 1.125,
+      "playbook": [
+        0.25,
+        1.5,
+        2.5
+      ]
+    },
+    "P55": {
+      "pattern": "Dark Cloud Cover",
+      "family": "Candlestick",
+      "direction": -1,
+      "weights": [
+        0.469889,
+        0.15,
+        0.075294,
+        -0.034032,
+        -0.091643,
+        -0.404522,
+        0.380811,
+        0.128787,
+        0.27366
+      ],
+      "bias": -0.434786,
+      "signals": 9,
+      "trades": 5,
+      "wins": 3,
+      "pnl_atr": 0.25,
+      "playbook": [
+        0.15,
+        1.1,
+        2.0
+      ]
+    },
+    "P56": {
+      "pattern": "Bearish Harami",
+      "family": "Candlestick",
+      "direction": -1,
+      "weights": [
+        0.403805,
+        -0.061542,
+        0.079199,
+        -0.009279,
+        0.652569,
+        -0.494165,
+        0.494902,
+        0.089699,
+        0.163857
+      ],
+      "bias": -0.593659,
+      "signals": 15,
+      "trades": 2,
+      "wins": 0,
+      "pnl_atr": -2.5,
+      "playbook": [
+        0.3,
+        1.0,
+        1.8
+      ]
+    },
+    "P57": {
+      "pattern": "Tweezer Top",
+      "family": "Candlestick",
+      "direction": -1,
+      "weights": [
+        0.521933,
+        -0.367143,
+        0.109943,
+        -0.4049,
+        0.129131,
+        -0.407738,
+        1.008767,
+        0.169847,
+        0.250325
+      ],
+      "bias": -0.396778,
+      "signals": 1896,
+      "trades": 6,
+      "wins": 6,
+      "pnl_atr": 1.625,
+      "playbook": [
+        0.2,
+        1.0,
+        2.0
+      ]
+    },
+    "P58": {
+      "pattern": "Bearish Kicker",
+      "family": "Candlestick",
+      "direction": -1,
+      "weights": [
+        0.408328,
+        0.15,
+        0.062238,
+        0.055785,
+        0.158017,
+        -0.504909,
+        0.689788,
+        0.109837,
+        0.270504
+      ],
+      "bias": -0.48096,
+      "signals": 20,
+      "trades": 4,
+      "wins": 2,
+      "pnl_atr": -1.25,
+      "playbook": [
+        0.1,
+        1.3,
+        2.4
+      ]
+    },
+    "P59": {
+      "pattern": "Bearish Marubozu",
+      "family": "Candlestick",
+      "direction": -1,
+      "weights": [
+        0.434153,
+        0.15,
+        -0.052795,
+        -0.101583,
+        -0.115847,
+        -0.284059,
+        0.665847,
+        0.221855,
+        0.225432
+      ],
+      "bias": -0.265847,
+      "signals": 70,
+      "trades": 1,
+      "wins": 0,
+      "pnl_atr": -1.875,
+      "playbook": [
+        0.3,
+        1.5,
+        2.0
+      ]
+    },
+    "P60": {
+      "pattern": "Doji Indecision",
+      "family": "Candlestick",
+      "direction": 0,
+      "weights": [
+        0.85,
+        0.15,
+        0.2,
+        0.1,
+        0.3,
+        0.1,
+        0.25,
+        0.45,
+        0.3
+      ],
+      "bias": 0.15,
+      "signals": 0,
+      "trades": 0,
+      "wins": 0,
+      "pnl_atr": 0.0,
+      "playbook": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "P61": {
+      "pattern": "Rising Three Methods",
+      "family": "Candlestick",
+      "direction": 1,
+      "weights": [
+        0.85,
+        0.15,
+        0.2,
+        0.1,
+        0.3,
+        0.1,
+        0.25,
+        0.45,
+        0.3
+      ],
+      "bias": 0.15,
+      "signals": 0,
+      "trades": 0,
+      "wins": 0,
+      "pnl_atr": 0.0,
+      "playbook": [
+        0.2,
+        1.2,
+        2.2
+      ]
+    },
+    "P62": {
+      "pattern": "Falling Three Methods",
+      "family": "Candlestick",
+      "direction": -1,
+      "weights": [
+        0.85,
+        0.15,
+        0.2,
+        0.1,
+        0.3,
+        0.1,
+        0.25,
+        0.45,
+        0.3
+      ],
+      "bias": 0.15,
+      "signals": 0,
+      "trades": 0,
+      "wins": 0,
+      "pnl_atr": 0.0,
+      "playbook": [
+        0.2,
+        1.2,
+        2.2
+      ]
+    },
+    "P63": {
+      "pattern": "Abandoned Baby",
+      "family": "Candlestick",
+      "direction": 0,
+      "weights": [
+        0.85,
+        0.15,
+        0.2,
+        0.1,
+        0.3,
+        0.1,
+        0.25,
+        0.45,
+        0.3
+      ],
+      "bias": 0.15,
+      "signals": 0,
+      "trades": 0,
+      "wins": 0,
+      "pnl_atr": 0.0,
+      "playbook": [
+        0.15,
+        1.2,
+        3.0
+      ]
+    },
+    "P64": {
+      "pattern": "Upside Tasuki Gap",
+      "family": "Candlestick",
+      "direction": 1,
+      "weights": [
+        0.529591,
+        0.199352,
+        0.193189,
+        -0.242193,
+        0.224645,
+        -0.393278,
+        0.160284,
+        0.141332,
+        0.307465
+      ],
+      "bias": -0.432561,
+      "signals": 44,
+      "trades": 6,
+      "wins": 4,
+      "pnl_atr": 1.25,
+      "playbook": [
+        0.2,
+        1.1,
+        2.0
+      ]
+    },
+    "P02": {
+      "pattern": "Liquidity Sweep",
+      "family": "SMC",
+      "direction": 0,
+      "weights": [
+        0.286504,
+        -0.062765,
+        -0.013869,
+        -0.161112,
+        0.407683,
+        -0.598009,
+        0.619358,
+        0.047549,
+        0.154252
+      ],
+      "bias": -0.654994,
+      "signals": 213,
+      "trades": 3,
+      "wins": 1,
+      "pnl_atr": -2.5,
+      "playbook": [
+        0.2,
+        1.2,
+        2.5
+      ]
+    },
+    "P04": {
+      "pattern": "BOS / MSS",
+      "family": "SMC",
+      "direction": 0,
+      "weights": [
+        0.354766,
+        -0.388478,
+        0.134427,
+        -0.296153,
+        0.462095,
+        -0.553765,
+        0.184755,
+        0.103728,
+        0.359258
+      ],
+      "bias": -0.557477,
+      "signals": 3123,
+      "trades": 7,
+      "wins": 6,
+      "pnl_atr": 1.5313,
+      "playbook": [
+        0.2,
+        1.3,
+        2.6
+      ]
+    },
+    "P05": {
+      "pattern": "Fair Value Gap",
+      "family": "SMC",
+      "direction": 0,
+      "weights": [
+        0.571078,
+        -0.190305,
+        0.115315,
+        -0.244283,
+        -0.07686,
+        -0.372579,
+        0.035278,
+        0.045472,
+        0.319818
+      ],
+      "bias": -0.35713,
+      "signals": 7806,
+      "trades": 0,
+      "wins": 4,
+      "pnl_atr": -0.875,
+      "playbook": [
+        0.35,
+        1.2,
+        2.4
+      ]
+    },
+    "P17": {
+      "pattern": "CHoCH",
+      "family": "SMC",
+      "direction": 0,
+      "weights": [
+        0.397398,
+        0.15,
+        0.123173,
+        -0.236166,
+        0.214231,
+        -0.50807,
+        0.114131,
+        0.178561,
+        0.299103
+      ],
+      "bias": -0.496574,
+      "signals": 8,
+      "trades": 5,
+      "wins": 3,
+      "pnl_atr": -0.25,
+      "playbook": [
+        0.2,
+        1.3,
+        2.6
+      ]
+    },
+    "P18": {
+      "pattern": "Order Block",
+      "family": "SMC",
+      "direction": 0,
+      "weights": [
+        0.381638,
+        -0.09369,
+        0.107351,
+        -0.281636,
+        -0.040173,
+        -0.454935,
+        0.100523,
+        0.128821,
+        0.469412
+      ],
+      "bias": -0.519089,
+      "signals": 1893,
+      "trades": 3,
+      "wins": 3,
+      "pnl_atr": -1.5,
+      "playbook": [
+        0.3,
+        1.2,
+        2.5
+      ]
+    },
+    "P26": {
+      "pattern": "Premium / Discount",
+      "family": "SMC",
+      "direction": 0,
+      "weights": [
+        0.85,
+        0.15,
+        0.2,
+        0.1,
+        0.3,
+        0.1,
+        0.25,
+        0.45,
+        0.3
+      ],
+      "bias": 0.15,
+      "signals": 0,
+      "trades": 0,
+      "wins": 0,
+      "pnl_atr": 0.0,
+      "playbook": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "P34": {
+      "pattern": "Liquidity Void",
+      "family": "SMC",
+      "direction": 0,
+      "weights": [
+        0.85,
+        0.15,
+        0.2,
+        0.1,
+        0.3,
+        0.1,
+        0.25,
+        0.45,
+        0.3
+      ],
+      "bias": 0.15,
+      "signals": 0,
+      "trades": 0,
+      "wins": 0,
+      "pnl_atr": 0.0,
+      "playbook": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "P35": {
+      "pattern": "Wick Rejection",
+      "family": "SMC",
+      "direction": 0,
+      "weights": [
+        0.471194,
+        -0.276044,
+        0.161687,
+        -0.168319,
+        0.571853,
+        -0.493341,
+        -0.11465,
+        -0.00598,
+        0.3
+      ],
+      "bias": -0.481343,
+      "signals": 816,
+      "trades": 1,
+      "wins": 0,
+      "pnl_atr": -1.9375,
+      "playbook": [
+        0.15,
+        1.0,
+        2.0
+      ]
+    },
+    "P39": {
+      "pattern": "Range Compression",
+      "family": "SMC",
+      "direction": 0,
+      "weights": [
+        0.85,
+        0.15,
+        0.2,
+        0.1,
+        0.3,
+        0.1,
+        0.25,
+        0.45,
+        0.3
+      ],
+      "bias": 0.15,
+      "signals": 0,
+      "trades": 0,
+      "wins": 0,
+      "pnl_atr": 0.0,
+      "playbook": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "P06": {
+      "pattern": "Double Top",
+      "family": "Chart",
+      "direction": -1,
+      "weights": [
+        0.220451,
+        -0.488206,
+        0.075517,
+        -0.226862,
+        0.066503,
+        -0.621028,
+        0.146833,
+        0.060398,
+        0.314793
+      ],
+      "bias": -0.689399,
+      "signals": 419,
+      "trades": 5,
+      "wins": 8,
+      "pnl_atr": -0.9063,
+      "playbook": [
+        0.25,
+        1.6,
+        3.0
+      ]
+    },
+    "P07": {
+      "pattern": "Double Bottom",
+      "family": "Chart",
+      "direction": 1,
+      "weights": [
+        0.327578,
+        0.132789,
+        0.071914,
+        -0.083662,
+        -0.171547,
+        -0.446499,
+        -0.300821,
+        0.135904,
+        0.473278
+      ],
+      "bias": -0.546563,
+      "signals": 628,
+      "trades": 3,
+      "wins": 3,
+      "pnl_atr": -2.5,
+      "playbook": [
+        0.25,
+        1.6,
+        3.0
+      ]
+    },
+    "P08": {
+      "pattern": "Head & Shoulders",
+      "family": "Chart",
+      "direction": -1,
+      "weights": [
+        0.205504,
+        -0.200073,
+        -0.109656,
+        -0.230805,
+        0.3,
+        -0.51135,
+        0.665409,
+        0.089576,
+        0.127877
+      ],
+      "bias": -0.60823,
+      "signals": 214,
+      "trades": 2,
+      "wins": 0,
+      "pnl_atr": -4.5,
+      "playbook": [
+        0.3,
+        1.8,
+        3.5
+      ]
+    },
+    "P09": {
+      "pattern": "Inverse Head & Shoulders",
+      "family": "Chart",
+      "direction": 1,
+      "weights": [
+        0.265676,
+        0.184939,
+        0.150001,
+        -0.422084,
+        -0.459977,
+        -0.558906,
+        0.289132,
+        0.05591,
+        0.311476
+      ],
+      "bias": -0.53744,
+      "signals": 250,
+      "trades": 13,
+      "wins": 10,
+      "pnl_atr": 3.25,
+      "playbook": [
+        0.3,
+        1.8,
+        3.5
+      ]
+    },
+    "P10": {
+      "pattern": "Rising Wedge",
+      "family": "Chart",
+      "direction": 0,
+      "weights": [
+        0.423646,
+        0.15,
+        0.03105,
+        -0.072803,
+        -0.049311,
+        -0.39931,
+        -0.016568,
+        0.113019,
+        0.453127
+      ],
+      "bias": -0.459077,
+      "signals": 350,
+      "trades": 2,
+      "wins": 1,
+      "pnl_atr": -1.9688,
+      "playbook": [
+        0.25,
+        1.6,
+        3.0
+      ]
+    },
+    "P11": {
+      "pattern": "Falling Wedge",
+      "family": "Chart",
+      "direction": 0,
+      "weights": [
+        0.4356,
+        -0.22443,
+        -0.166771,
+        -0.456734,
+        0.150357,
+        -0.414456,
+        0.50808,
+        0.11338,
+        0.220173
+      ],
+      "bias": -0.441999,
+      "signals": 314,
+      "trades": 6,
+      "wins": 4,
+      "pnl_atr": -0.0,
+      "playbook": [
+        0.25,
+        1.6,
+        3.0
+      ]
+    },
+    "P12": {
+      "pattern": "Triple Top",
+      "family": "Chart",
+      "direction": -1,
+      "weights": [
+        0.174616,
+        -0.336044,
+        0.179511,
+        -0.082893,
+        0.018354,
+        -0.713537,
+        0.494282,
+        0.015672,
+        0.28583
+      ],
+      "bias": -0.69423,
+      "signals": 174,
+      "trades": 3,
+      "wins": 6,
+      "pnl_atr": -2.9688,
+      "playbook": [
+        0.3,
+        1.8,
+        3.5
+      ]
+    },
+    "P13": {
+      "pattern": "Triple Bottom",
+      "family": "Chart",
+      "direction": 1,
+      "weights": [
+        0.35745,
+        0.016102,
+        0.128359,
+        -0.217316,
+        0.196967,
+        -0.443057,
+        -0.057487,
+        0.15602,
+        0.425466
+      ],
+      "bias": -0.465688,
+      "signals": 292,
+      "trades": 6,
+      "wins": 5,
+      "pnl_atr": -0.8125,
+      "playbook": [
+        0.3,
+        1.8,
+        3.5
+      ]
+    },
+    "P68": {
+      "pattern": "Ascending Triangle",
+      "family": "Chart",
+      "direction": 1,
+      "weights": [
+        0.412605,
+        0.175814,
+        0.001054,
+        -0.099767,
+        -0.092879,
+        -0.409391,
+        0.544892,
+        0.129759,
+        0.329873
+      ],
+      "bias": -0.433193,
+      "signals": 287,
+      "trades": 5,
+      "wins": 5,
+      "pnl_atr": -0.7187,
+      "playbook": [
+        0.25,
+        1.5,
+        3.0
+      ]
+    },
+    "P69": {
+      "pattern": "Descending Triangle",
+      "family": "Chart",
+      "direction": -1,
+      "weights": [
+        0.293124,
+        -0.14115,
+        0.024091,
+        -0.073011,
+        0.496241,
+        -0.592622,
+        0.167973,
+        0.087751,
+        0.248555
+      ],
+      "bias": -0.592502,
+      "signals": 287,
+      "trades": 6,
+      "wins": 5,
+      "pnl_atr": -0.3438,
+      "playbook": [
+        0.25,
+        1.5,
+        3.0
+      ]
+    },
+    "P76": {
+      "pattern": "Channel",
+      "family": "Chart",
+      "direction": 0,
+      "weights": [
+        0.49896,
+        -0.337386,
+        0.136964,
+        -0.189359,
+        0.203047,
+        -0.487657,
+        -0.305853,
+        0.003657,
+        0.562574
+      ],
+      "bias": -0.488255,
+      "signals": 2271,
+      "trades": 1,
+      "wins": 0,
+      "pnl_atr": -2.5625,
+      "playbook": [
+        0.3,
+        1.5,
+        2.5
+      ]
+    },
+    "P70": {
+      "pattern": "Bullish Flag",
+      "family": "Chart",
+      "direction": 1,
+      "weights": [
+        0.85,
+        0.15,
+        0.2,
+        0.1,
+        0.3,
+        0.1,
+        0.25,
+        0.45,
+        0.3
+      ],
+      "bias": 0.15,
+      "signals": 0,
+      "trades": 0,
+      "wins": 0,
+      "pnl_atr": 0.0,
+      "playbook": [
+        0.2,
+        1.2,
+        2.4
+      ]
+    },
+    "P70b": {
+      "pattern": "Bearish Flag",
+      "family": "Chart",
+      "direction": -1,
+      "weights": [
+        0.85,
+        0.15,
+        0.2,
+        0.1,
+        0.3,
+        0.1,
+        0.25,
+        0.45,
+        0.3
+      ],
+      "bias": 0.15,
+      "signals": 0,
+      "trades": 0,
+      "wins": 0,
+      "pnl_atr": 0.0,
+      "playbook": [
+        0.2,
+        1.2,
+        2.4
+      ]
+    },
+    "P71": {
+      "pattern": "Cup & Handle",
+      "family": "Chart",
+      "direction": 1,
+      "weights": [
+        0.85,
+        0.15,
+        0.2,
+        0.1,
+        0.3,
+        0.1,
+        0.25,
+        0.45,
+        0.3
+      ],
+      "bias": 0.15,
+      "signals": 0,
+      "trades": 0,
+      "wins": 0,
+      "pnl_atr": 0.0,
+      "playbook": [
+        0.3,
+        1.6,
+        3.2
+      ]
+    },
+    "P72": {
+      "pattern": "Rectangle",
+      "family": "Chart",
+      "direction": 0,
+      "weights": [
+        0.85,
+        0.15,
+        0.2,
+        0.1,
+        0.3,
+        0.1,
+        0.25,
+        0.45,
+        0.3
+      ],
+      "bias": 0.15,
+      "signals": 0,
+      "trades": 0,
+      "wins": 0,
+      "pnl_atr": 0.0,
+      "playbook": [
+        0.25,
+        1.4,
+        2.8
+      ]
+    },
+    "P73": {
+      "pattern": "Rounding Bottom",
+      "family": "Chart",
+      "direction": 1,
+      "weights": [
+        0.85,
+        0.15,
+        0.2,
+        0.1,
+        0.3,
+        0.1,
+        0.25,
+        0.45,
+        0.3
+      ],
+      "bias": 0.15,
+      "signals": 0,
+      "trades": 0,
+      "wins": 0,
+      "pnl_atr": 0.0,
+      "playbook": [
+        0.3,
+        1.6,
+        3.0
+      ]
+    },
+    "P74": {
+      "pattern": "Diamond Top",
+      "family": "Chart",
+      "direction": -1,
+      "weights": [
+        0.359142,
+        -0.301997,
+        -0.036446,
+        -0.132908,
+        0.319381,
+        -0.473946,
+        0.730986,
+        0.040948,
+        0.155986
+      ],
+      "bias": -0.551225,
+      "signals": 813,
+      "trades": 3,
+      "wins": 2,
+      "pnl_atr": -2.75,
+      "playbook": [
+        0.3,
+        1.6,
+        3.2
+      ]
+    },
+    "P75": {
+      "pattern": "Broadening Wedge",
+      "family": "Chart",
+      "direction": 0,
+      "weights": [
+        0.85,
+        0.15,
+        0.2,
+        0.1,
+        0.3,
+        0.1,
+        0.25,
+        0.45,
+        0.3
+      ],
+      "bias": 0.15,
+      "signals": 0,
+      "trades": 0,
+      "wins": 0,
+      "pnl_atr": 0.0,
+      "playbook": [
+        0.3,
+        1.6,
+        3.0
+      ]
+    },
+    "P65": {
+      "pattern": "Symmetrical Triangle",
+      "family": "Chart",
+      "direction": 0,
+      "weights": [
+        0.85,
+        0.15,
+        0.2,
+        0.1,
+        0.3,
+        0.1,
+        0.25,
+        0.45,
+        0.3
+      ],
+      "bias": 0.15,
+      "signals": 0,
+      "trades": 0,
+      "wins": 0,
+      "pnl_atr": 0.0,
+      "playbook": [
+        0.25,
+        1.5,
+        3.0
+      ]
+    },
+    "P66": {
+      "pattern": "Head & Shoulders v2",
+      "family": "Chart",
+      "direction": 0,
+      "weights": [
+        0.85,
+        0.15,
+        0.2,
+        0.1,
+        0.3,
+        0.1,
+        0.25,
+        0.45,
+        0.3
+      ],
+      "bias": 0.15,
+      "signals": 0,
+      "trades": 0,
+      "wins": 0,
+      "pnl_atr": 0.0,
+      "playbook": [
+        0.3,
+        1.8,
+        3.5
+      ]
+    }
+  },
+  "session": {
+    "offset_hours": 0,
+    "buckets": {
+      "XAUUSD_H1": {
+        "hour_13": {
+          "trades": 6,
+          "wins": 4,
+          "pnl_atr": 1.375,
+          "avg_atr": 20.595333,
+          "long": 3,
+          "short": 3
+        },
+        "london": {
+          "trades": 58,
+          "wins": 23,
+          "pnl_atr": -37.375,
+          "avg_atr": 19.552318,
+          "long": 28,
+          "short": 30
+        },
+        "new_york": {
+          "trades": 45,
+          "wins": 23,
+          "pnl_atr": -14.0,
+          "avg_atr": 21.130759,
+          "long": 23,
+          "short": 22
+        },
+        "overlap_london_new_york": {
+          "trades": 26,
+          "wins": 10,
+          "pnl_atr": -15.625,
+          "avg_atr": 20.541062,
+          "long": 13,
+          "short": 13
+        },
+        "day_tue": {
+          "trades": 34,
+          "wins": 21,
+          "pnl_atr": 0.125,
+          "avg_atr": 19.111285,
+          "long": 20,
+          "short": 14
+        },
+        "hour_15": {
+          "trades": 8,
+          "wins": 3,
+          "pnl_atr": -5.75,
+          "avg_atr": 20.870368,
+          "long": 3,
+          "short": 5
+        },
+        "hour_02": {
+          "trades": 5,
+          "wins": 2,
+          "pnl_atr": -2.625,
+          "avg_atr": 21.469232,
+          "long": 2,
+          "short": 3
+        },
+        "sydney": {
+          "trades": 64,
+          "wins": 37,
+          "pnl_atr": -5.875,
+          "avg_atr": 20.656969,
+          "long": 31,
+          "short": 33
+        },
+        "tokyo": {
+          "trades": 63,
+          "wins": 38,
+          "pnl_atr": -2.25,
+          "avg_atr": 20.232918,
+          "long": 28,
+          "short": 35
+        },
+        "day_wed": {
+          "trades": 31,
+          "wins": 14,
+          "pnl_atr": -14.25,
+          "avg_atr": 19.005846,
+          "long": 19,
+          "short": 12
+        },
+        "hour_07": {
+          "trades": 10,
+          "wins": 7,
+          "pnl_atr": 1.75,
+          "avg_atr": 18.52644,
+          "long": 3,
+          "short": 7
+        },
+        "overlap_tokyo_london": {
+          "trades": 10,
+          "wins": 7,
+          "pnl_atr": 1.75,
+          "avg_atr": 18.52644,
+          "long": 3,
+          "short": 7
+        },
+        "hour_10": {
+          "trades": 6,
+          "wins": 2,
+          "pnl_atr": -5.75,
+          "avg_atr": 18.772683,
+          "long": 4,
+          "short": 2
+        },
+        "hour_11": {
+          "trades": 4,
+          "wins": 2,
+          "pnl_atr": -0.875,
+          "avg_atr": 19.206672,
+          "long": 2,
+          "short": 2
+        },
+        "hour_12": {
+          "trades": 4,
+          "wins": 1,
+          "pnl_atr": -3.25,
+          "avg_atr": 19.950825,
+          "long": 1,
+          "short": 3
+        },
+        "hour_00": {
+          "trades": 13,
+          "wins": 5,
+          "pnl_atr": -8.625,
+          "avg_atr": 21.502551,
+          "long": 5,
+          "short": 8
+        },
+        "day_thu": {
+          "trades": 26,
+          "wins": 15,
+          "pnl_atr": -4.875,
+          "avg_atr": 20.660895,
+          "long": 8,
+          "short": 18
+        },
+        "hour_19": {
+          "trades": 9,
+          "wins": 5,
+          "pnl_atr": -2.75,
+          "avg_atr": 21.201606,
+          "long": 4,
+          "short": 5
+        },
+        "day_fri": {
+          "trades": 34,
+          "wins": 18,
+          "pnl_atr": -8.0,
+          "avg_atr": 20.661635,
+          "long": 12,
+          "short": 22
+        },
+        "hour_17": {
+          "trades": 2,
+          "wins": 2,
+          "pnl_atr": 2.0,
+          "avg_atr": 21.459292,
+          "long": 0,
+          "short": 2
+        },
+        "hour_23": {
+          "trades": 7,
+          "wins": 5,
+          "pnl_atr": 2.125,
+          "avg_atr": 21.247491,
+          "long": 2,
+          "short": 5
+        },
+        "day_sun": {
+          "trades": 10,
+          "wins": 7,
+          "pnl_atr": 2.625,
+          "avg_atr": 22.268292,
+          "long": 5,
+          "short": 5
+        },
+        "hour_05": {
+          "trades": 6,
+          "wins": 3,
+          "pnl_atr": -2.125,
+          "avg_atr": 19.23911,
+          "long": 4,
+          "short": 2
+        },
+        "hour_14": {
+          "trades": 8,
+          "wins": 2,
+          "pnl_atr": -8.0,
+          "avg_atr": 20.737727,
+          "long": 6,
+          "short": 2
+        },
+        "hour_04": {
+          "trades": 7,
+          "wins": 5,
+          "pnl_atr": 2.5,
+          "avg_atr": 19.758883,
+          "long": 3,
+          "short": 4
+        },
+        "hour_01": {
+          "trades": 5,
+          "wins": 4,
+          "pnl_atr": 2.75,
+          "avg_atr": 21.886166,
+          "long": 3,
+          "short": 2
+        },
+        "hour_09": {
+          "trades": 4,
+          "wins": 1,
+          "pnl_atr": -4.75,
+          "avg_atr": 18.659608,
+          "long": 1,
+          "short": 3
+        },
+        "hour_16": {
+          "trades": 5,
+          "wins": 4,
+          "pnl_atr": 2.625,
+          "avg_atr": 21.101731,
+          "long": 4,
+          "short": 1
+        },
+        "hour_08": {
+          "trades": 8,
+          "wins": 1,
+          "pnl_atr": -12.125,
+          "avg_atr": 18.617639,
+          "long": 5,
+          "short": 3
+        },
+        "day_mon": {
+          "trades": 13,
+          "wins": 3,
+          "pnl_atr": -15.5,
+          "avg_atr": 22.263038,
+          "long": 8,
+          "short": 5
+        },
+        "hour_06": {
+          "trades": 7,
+          "wins": 5,
+          "pnl_atr": 1.75,
+          "avg_atr": 18.946362,
+          "long": 3,
+          "short": 4
+        },
+        "hour_03": {
+          "trades": 10,
+          "wins": 7,
+          "pnl_atr": 2.375,
+          "avg_atr": 20.527003,
+          "long": 5,
+          "short": 5
+        },
+        "hour_18": {
+          "trades": 1,
+          "wins": 1,
+          "pnl_atr": 1.0,
+          "avg_atr": 21.550648,
+          "long": 1,
+          "short": 0
+        },
+        "hour_20": {
+          "trades": 2,
+          "wins": 1,
+          "pnl_atr": -1.25,
+          "avg_atr": 25.486401,
+          "long": 1,
+          "short": 1
+        },
+        "hour_22": {
+          "trades": 3,
+          "wins": 1,
+          "pnl_atr": -2.375,
+          "avg_atr": 18.820391,
+          "long": 2,
+          "short": 1
+        },
+        "overlap_new_york_sydney": {
+          "trades": 11,
+          "wins": 6,
+          "pnl_atr": -2.25,
+          "avg_atr": 20.010894,
+          "long": 7,
+          "short": 4
+        },
+        "hour_21": {
+          "trades": 8,
+          "wins": 5,
+          "pnl_atr": 0.125,
+          "avg_atr": 20.943141,
+          "long": 5,
+          "short": 3
+        }
+      }
+    }
+  },
+  "session_gate": 0.3
+}

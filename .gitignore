@@ -1,0 +1,8 @@
+brain/__pycache__/
+brain/state/
+__pycache__/
+*.pyc
+installer/_check.exe
+installer/stage/
+installer/payload.zip
+_selftest_weights.json
